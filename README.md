@@ -31,6 +31,7 @@ docker compose up --build
 Landing: http://localhost:3000  
 App: http://localhost:3000/login  
 API docs: http://localhost:8000/api/v1/docs
+Live demo: https://80eb2212909eee.app.lhr.life
 
 **Demo login (synthetic):** `owner@demo.agentops.local` / `demo-password-ok`  
 Viewer: `viewer@demo.agentops.local` / `demo-password-ok`
