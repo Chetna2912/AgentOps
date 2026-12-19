@@ -35,7 +35,7 @@ Thumbs.db
 *.swp
 
 # Runtime / local data
-data/
+/data/
 uploads/
 *.log
 coverage/
