@@ -4,6 +4,9 @@ Enterprise platform for **designing, executing, monitoring and evaluating** AI-p
 
 The product is **not** a chat app. The flagship path is customer support for a failed payment, ending in a **SANDBOX** refund that never moves real money.
 
+## Live Link 
+https://agentops.up.railway.app/
+
 ## Architecture
 
 Modular monolith: FastAPI (`services` via `python -m agentops.api`) + Celery workers + Next.js App Router. PostgreSQL (pgvector) is the system of record, including checkpoints. Redis is the broker, pub/sub and rate-limit store.
